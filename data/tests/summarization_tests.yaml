@@ -1,0 +1,10 @@
+- id: t1
+  name: Simple text
+  input_data:
+    text: "ChatGPT is a large language model developed by OpenAI."
+  expected_output: "ChatGPT is a language model by OpenAI."
+- id: t2
+  name: Longer text
+  input_data:
+    text: "OpenAI develops advanced AI models. These models help developers build intelligent applications."
+  expected_output: "OpenAI builds AI models that power intelligent apps."

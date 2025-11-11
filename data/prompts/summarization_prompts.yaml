@@ -1,0 +1,12 @@
+- id: sum-1
+  name: Short summary
+  content: "Summarize the following text in 1 sentence: {text}"
+  model: gpt-4
+  temperature: 0.2
+  max_tokens: 128
+- id: sum-2
+  name: Detailed summary
+  content: "Provide a detailed summary (3-5 bullet points) of the following text: {text}"
+  model: gpt-4
+  temperature: 0.3
+  max_tokens: 256

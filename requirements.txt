@@ -1,0 +1,13 @@
+openai
+anthropic
+aiohttp
+pyyaml
+pydantic
+pytest
+click
+numpy
+scikit-learn
+rouge-score
+sentence-transformers
+fastapi
+uvicorn[standard]

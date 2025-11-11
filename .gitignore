@@ -1,0 +1,41 @@
+# Общие
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.dist/
+build/
+.venv/
+venv/
+.env
+.env.*
+
+# Тесты и отчеты
+.coverage
+htmlcov/
+.pytest_cache/
+/tests/
+
+# Data
+/data/results/
+/data/reports/
+
+# Спецификации (внутренние, опционально не публиковать)
+/specs/
+.github/
+.specify/
+
+# Local env overrides
+.env.local
+
