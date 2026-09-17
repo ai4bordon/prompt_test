@@ -25,7 +25,6 @@ venv/
 .coverage
 htmlcov/
 .pytest_cache/
-/tests/
 
 # Data
 /data/results/
@@ -33,7 +32,6 @@ htmlcov/
 
 # Спецификации (внутренние, опционально не публиковать)
 /specs/
-.github/
 .specify/
 
 # Local env overrides
