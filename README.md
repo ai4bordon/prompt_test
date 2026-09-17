@@ -1,5 +1,6 @@
 # Prompt Test Lab
 
+[![CI](https://github.com/ai4bordon/prompt_test/actions/workflows/ci.yml/badge.svg?branch=001-automated-prompt-testing)](https://github.com/ai4bordon/prompt_test/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](#)
 
 Автоматизированная система тестирования, оценки, сравнения и оптимизации промптов для LLM (OpenAI, Anthropic и др.).
